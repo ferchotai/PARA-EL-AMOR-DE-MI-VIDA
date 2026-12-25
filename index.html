@@ -318,6 +318,7 @@ songs.forEach((song,i)=>{
   $('#modalText').textContent=song.artist;
   $('#modal .modal-box').classList.remove('letter-paper','empty-letter');
   player.pause(); player.removeAttribute('src'); player.load(); player.remove();
+   window.open('https://www.youtube.com/results?search_query='+encodeURIComponent(song.title+' '+song.artist),'_blank');
   if(song.audio){
    player.src=song.audio;
    $('#modalText').after(player);
